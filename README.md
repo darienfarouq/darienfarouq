@@ -16,6 +16,7 @@ I'm interested in information security, digital forensics, and understanding how
 - Python
 - C++
 - Java
+- Object-Oriented Programming (OOP)
 
 ### 🌱 Currently Learning
 - Cybersecurity Fundamentals
@@ -24,6 +25,7 @@ I'm interested in information security, digital forensics, and understanding how
 ### 📂 Projects
 - **BMI Calculator:** A simple calculator built using Python.
 - **Real-Time Emotion Detection:** A Python project that uses OpenCV and FER to detect faces through a webcam and recognize their emotions in real time.
+- **Sentiment Analysis:** A Python application that uses TextBlob to analyze text and classify its sentiment as Positive, Negative, or Neutral.
 
 ### 📫 Connect with Me
 - LinkedIn: https://www.linkedin.com/in/darien-ayman-9ba057195/
