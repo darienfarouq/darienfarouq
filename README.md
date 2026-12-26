@@ -23,6 +23,7 @@ I'm interested in information security, digital forensics, and understanding how
 
 ### 📂 Projects
 - **BMI Calculator:** A simple calculator built using Python.
+- **Real-Time Emotion Detection:** A Python project that uses OpenCV and FER to detect faces through a webcam and recognize their emotions in real time.
 
 ### 📫 Connect with Me
 - LinkedIn: https://www.linkedin.com/in/darien-ayman-9ba057195/
