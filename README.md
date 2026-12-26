@@ -38,4 +38,4 @@ I'm interested in information security, digital forensics, and understanding how
 
 ---
 
-*Always learning, building, and improving.*
+*Exploring technology, questioning the unknown, and creating my own path.*
