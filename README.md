@@ -29,6 +29,8 @@ I'm interested in information security, digital forensics, and understanding how
 - **Rock-Paper-Scissors Game:** A C++ console game where players compete against the computer using random selection and basic game logic.
 - **C++ Quiz Game:** A timed multiple-choice quiz game featuring three difficulty levels, customizable question counts, and a countdown timer using C++ multithreading.
 - **C++ To-Do List:** A simple console-based task management application that allows users to add and view up to 10 tasks.
+- **C++ Number System Converter:** A console-based application that converts decimal numbers into Binary, Octal, and Hexadecimal representations.
+
 
 
 ### 📫 Connect with Me
