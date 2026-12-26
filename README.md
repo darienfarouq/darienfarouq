@@ -28,6 +28,8 @@ I'm interested in information security, digital forensics, and understanding how
 - **Sentiment Analysis:** A Python application that uses TextBlob to analyze text and classify its sentiment as Positive, Negative, or Neutral.
 - **Rock-Paper-Scissors Game:** A C++ console game where players compete against the computer using random selection and basic game logic.
 - **C++ Quiz Game:** A timed multiple-choice quiz game featuring three difficulty levels, customizable question counts, and a countdown timer using C++ multithreading.
+- **C++ To-Do List:** A simple console-based task management application that allows users to add and view up to 10 tasks.
+
 
 ### 📫 Connect with Me
 - LinkedIn: https://www.linkedin.com/in/darien-ayman-9ba057195/
